@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>프로필 | 홍길동</title>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side">
+      <a class="name" href="home.html">홍길동</a>
+      <p class="role">웹 화면을 만드는 학생</p>
+      <nav aria-label="주 메뉴">
+        <a href="home.html#works">작업</a>
+        <a href="profile.html" aria-current="page">프로필</a>
+        <a href="home.html#reach">연락</a>
+      </nav>
+      <button id="mode-btn" type="button" aria-pressed="false">어두운 화면</button>
+    </aside>
+
+    <main>
+      <section class="intro">
+        <h1>프로필</h1>
+        <p>여기에 자기소개를 두세 문장으로 적어주세요.</p>
+      </section>
+
+      <section>
+        <h2>기본 정보</h2>
+        <dl class="facts">
+          <dt>학교</dt><dd>○○대학교 ○○학과</dd>
+          <dt>관심 분야</dt><dd>프론트엔드, 웹 접근성</dd>
+          <dt>이메일</dt><dd>example@email.com</dd>
+        </dl>
+      </section>
+
+      <footer>© 2026 홍길동</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

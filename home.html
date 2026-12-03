@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>홍길동 | 웹 만드는 사람</title>
+  <meta name="description" content="홍길동의 웹 작업 모음입니다.">
+  <meta property="og:title" content="홍길동 | 웹 만드는 사람">
+  <meta property="og:description" content="홍길동의 웹 작업 모음입니다.">
+  <meta property="og:type" content="website">
+  <!-- 배포 후 실제 주소로 바꾸세요 -->
+  <meta property="og:image" content="https://내아이디.github.io/my-site/assets/preview.png">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side">
+      <a class="name" href="home.html">홍길동</a>
+      <p class="role">웹 화면을 만드는 학생</p>
+      <nav aria-label="주 메뉴">
+        <a href="home.html#works">작업</a>
+        <a href="profile.html">프로필</a>
+        <a href="home.html#reach">연락</a>
+      </nav>
+      <button id="mode-btn" type="button" aria-pressed="false">어두운 화면</button>
+    </aside>
+
+    <main>
+      <section class="intro">
+        <h1>눈에 잘 들어오는 웹 화면을 만듭니다</h1>
+        <p>○○대학교 ○○학과에서 HTML, CSS, JavaScript를 배우고 있습니다.</p>
+      </section>
+
+      <section id="works">
+        <h2>작업</h2>
+
+        <article class="work">
+          <img src="assets/shots/work-a.png" alt="작업 A 화면 캡처" loading="lazy">
+          <div>
+            <h3>작업 A 이름</h3>
+            <p>무엇을 만들었는지 한 줄로 적어주세요.</p>
+            <p class="stack">HTML, CSS</p>
+            <a href="https://github.com/내아이디/저장소A">코드 보기</a>
+          </div>
+        </article>
+
+        <article class="work">
+          <img src="assets/shots/work-b.png" alt="작업 B 화면 캡처" loading="lazy">
+          <div>
+            <h3>작업 B 이름</h3>
+            <p>무엇을 만들었는지 한 줄로 적어주세요.</p>
+            <p class="stack">HTML</p>
+            <a href="https://github.com/내아이디/저장소B">코드 보기</a>
+          </div>
+        </article>
+
+        <article class="work">
+          <img src="assets/shots/work-c.png" alt="작업 C 화면 캡처" loading="lazy">
+          <div>
+            <h3>작업 C 이름</h3>
+            <p>무엇을 만들었는지 한 줄로 적어주세요.</p>
+            <p class="stack">HTML, 접근성</p>
+            <a href="https://github.com/내아이디/저장소C">코드 보기</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="tools">
+        <h2>다루는 도구</h2>
+        <p>HTML5, CSS3, Flexbox, Grid, JavaScript, Git, GitHub Pages</p>
+      </section>
+
+      <section id="reach">
+        <h2>연락</h2>
+        <p><a href="mailto:example@email.com">example@email.com</a></p>
+        <p><a href="https://github.com/내아이디">github.com/내아이디</a></p>
+      </section>
+
+      <footer>© 2026 홍길동</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
